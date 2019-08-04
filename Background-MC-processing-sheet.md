@@ -9,13 +9,13 @@
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.DYJetsToLL_M-50_TuneCP5_13TeV-madgraphMLM-pythia8
 
 ### QCD
-- [ ] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-15to20_MuEnrichedPt5_TuneCP5_13TeV_pythia8
+- [ ] **Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-15to20_MuEnrichedPt5_TuneCP5_13TeV_pythia8**
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-20to30_MuEnrichedPt5_TuneCP5_13TeV_pythia8
-- [ ] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-30to50_MuEnrichedPt5_TuneCP5_13TeV_pythia8
+- [ ] **Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-30to50_MuEnrichedPt5_TuneCP5_13TeV_pythia8**
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-50to80_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-80to120_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-120to170_MuEnrichedPt5_TuneCP5_13TeV_pythia8
-- [ ] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-170to300_MuEnrichedPt5_TuneCP5_13TeV_pythia8
+- [ ] **Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-170to300_MuEnrichedPt5_TuneCP5_13TeV_pythia8**
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-300to470_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-470to600_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-600to800_MuEnrichedPt5_TuneCP5_13TeV_pythia8
@@ -31,7 +31,7 @@
 
 ### WJets
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.WJetsToLNu_HT-70To100_TuneCP5_13TeV-madgraphMLM-pythia8
-- [ ] Firefighter.ffConfig.production.Autumn18.bkgmc.WJetsToLNu_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8
+- [ ] **Firefighter.ffConfig.production.Autumn18.bkgmc.WJetsToLNu_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8**
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.WJetsToLNu_HT-200To400_TuneCP5_13TeV-madgraphMLM-pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.WJetsToLNu_HT-400To600_TuneCP5_13TeV-madgraphMLM-pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.WJetsToLNu_HT-600To800_TuneCP5_13TeV-madgraphMLM-pythia8
