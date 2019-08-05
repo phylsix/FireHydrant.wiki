@@ -15,7 +15,7 @@
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-50to80_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-80to120_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-120to170_MuEnrichedPt5_TuneCP5_13TeV_pythia8
-- [ ] **Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-170to300_MuEnrichedPt5_TuneCP5_13TeV_pythia8**
+- [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-170to300_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-300to470_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-470to600_MuEnrichedPt5_TuneCP5_13TeV_pythia8
 - [x] Firefighter.ffConfig.production.Autumn18.bkgmc.QCD_Pt-600to800_MuEnrichedPt5_TuneCP5_13TeV_pythia8
