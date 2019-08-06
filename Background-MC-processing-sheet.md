@@ -1,5 +1,5 @@
 
-- [datasets availability](https://home.fnal.gov/~wsi/public/lpcdm/backgroundsummary.txt)
+- [datasets availability](https://wsi.web.cern.ch/wsi/lpcdm/backgroundsummary.txt)
 - [site readiness](https://cms-site-readiness.web.cern.ch/cms-site-readiness/SiteReadiness/HTML/SiteReadinessReport.html)
 
 ***
