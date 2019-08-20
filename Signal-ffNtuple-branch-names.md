@@ -6,7 +6,6 @@
 run
 event
 lumi
-npv
 ```
 ## GenEvent*
 
@@ -15,6 +14,17 @@ puInteractionNum
 trueInteractionNum
 weight
 weightProduct
+```
+
+## PrimaryVertices
+
+```
+pv_n
+pv_rho
+pv_z
+pv_isFake
+pv_ndof
+pv_normChi2
 ```
 
 ## GEN*
