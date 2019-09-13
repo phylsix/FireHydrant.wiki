@@ -50,30 +50,42 @@ genjet_p4
 ## Trigger
 
 ```
-HLT_TrkMu12_DoubleTrkMu5NoFiltersNoVtx
-TOHLT_TrkMu12_DoubleTrkMu5NoFiltersNoVtx
-HLT_TrkMu16_DoubleTrkMu6NoFiltersNoVtx
-TOHLT_TrkMu16_DoubleTrkMu6NoFiltersNoVtx
 HLT_DoubleL2Mu23NoVtx_2Cha
 TOHLT_DoubleL2Mu23NoVtx_2Cha
+L1TOHLT_DoubleL2Mu23NoVtx_2Cha
+
 HLT_DoubleL2Mu23NoVtx_2Cha_NoL2Matched
 TOHLT_DoubleL2Mu23NoVtx_2Cha_NoL2Matched
+L1TOHLT_DoubleL2Mu23NoVtx_2Cha_NoL2Matched
+
 HLT_DoubleL2Mu23NoVtx_2Cha_CosmicSeed
 TOHLT_DoubleL2Mu23NoVtx_2Cha_CosmicSeed
+L1TOHLT_DoubleL2Mu23NoVtx_2Cha_CosmicSeed
+
 HLT_DoubleL2Mu23NoVtx_2Cha_CosmicSeed_NoL2Matched
 TOHLT_DoubleL2Mu23NoVtx_2Cha_CosmicSeed_NoL2Matched
-HLT_DoubleL2Mu25NoVtx_2Cha
-TOHLT_DoubleL2Mu25NoVtx_2Cha
-HLT_DoubleL2Mu25NoVtx_2Cha_NoL2Matched
-TOHLT_DoubleL2Mu25NoVtx_2Cha_NoL2Matched
-HLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed
-TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed
-HLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_NoL2Matched
-TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_NoL2Matched
+L1TOHLT_DoubleL2Mu23NoVtx_2Cha_CosmicSeed_NoL2Matched
+
 HLT_DoubleL2Mu25NoVtx_2Cha_Eta2p4
 TOHLT_DoubleL2Mu25NoVtx_2Cha_Eta2p4
+L1TOHLT_DoubleL2Mu25NoVtx_2Cha_Eta2p4
+
 HLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_Eta2p4
 TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_Eta2p4
+L1TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_Eta2p4
+
+HLT_DoubleL2Mu25NoVtx_2Cha
+TOHLT_DoubleL2Mu25NoVtx_2Cha
+L1TOHLT_DoubleL2Mu25NoVtx_2Cha
+HLT_DoubleL2Mu25NoVtx_2Cha_NoL2Matched
+TOHLT_DoubleL2Mu25NoVtx_2Cha_NoL2Matched
+L1TOHLT_DoubleL2Mu25NoVtx_2Cha_NoL2Matched
+HLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed
+TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed
+L1TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed
+HLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_NoL2Matched
+TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_NoL2Matched
+L1TOHLT_DoubleL2Mu25NoVtx_2Cha_CosmicSeed_NoL2Matched
 ```
 
 ## Muon
@@ -211,7 +223,15 @@ dsamuon_innerP4
 dsamuon_outerP4
 ```
 
-# pfjet
+## AK4JetCHS
+
+```txt
+akjet_p4
+akjet_jetid
+akjet_hadronEnergyFraction
+```
+
+## pfjet
 
 ```
 pfjet_n
@@ -379,4 +399,28 @@ metfilters_EcalBadCalibFilter
 metfilters_HBHENoiseFilter
 metfilters_HBHEIsoNoiseFilter
 metfilters_TriggerObjectMatchingFilter
+```
+
+## LeptonJet source/misc
+
+```txt
+ljsource_p4
+ljsource_charge
+ljsource_type
+
+ljmisc_numParallelDsa
+ljmisc_numParallelCosmic
+ljmisc_dsaPt
+ljmisc_dsaPtError
+ljmisc_dsaNumValidDTHits
+ljmisc_dsaNumValidCSCHits
+ljmisc_dsaNumValidRPCHits
+ljmisc_dsaNumValidMuonStations
+ljmisc_dsaNumValidDTChambers
+ljmisc_dsaHemisphere
+ljmisc_dsaDTTOF
+ljmisc_dsaDTTOFnDOF
+ljmisc_dsaDTTOFError
+ljmisc_dsaRPCTOF
+ljmisc_dsaIsSubsetRecoMuonWithInnerTrack
 ```
